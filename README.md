@@ -9,6 +9,7 @@ Site personnel statique (HTML/CSS) présentant trois profils professionnels : d�
 ├── index.html                          # Page d'accueil — présentation des 3 profils
 ├── cv_developpeur_frontend.html        # CV détaillé — Développeur Frontend Vue.js/TypeScript
 ├── cv_mecanicien_cycle_alternance.html # CV détaillé — Mécanicien Cycle en alternance
+├── cv_operateur_maintenance_cycle.html # CV détaillé — Opérateur Maintenance Cycle (ouvert à toute opportunité)
 └── assets/
     └── photos/
         ├── portrait/                   # Photo de portrait (hero)
